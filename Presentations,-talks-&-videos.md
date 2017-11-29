@@ -2,6 +2,8 @@ Want to know more about Fn Project from the people who created it?  Here's a lis
 
 ## Recorded presentations
 
+You can find most/all recorded presentations about Fn at [our YouTube page](https://www.youtube.com/c/fnproj)
+
 - Democratizing Serverless: The New Open Source Fn Platform by Travis Reeder and Reed Allman, Devoxx Belgium, Nov 2017 [![Democratizing Serverless](https://img.youtube.com/vi/RgtglVpoP7c/0.jpg)](https://www.youtube.com/watch?v=RgtglVpoP7c)
 
 - Java One keynote, Oct 2017 [![JavaOne Keynote](https://img.youtube.com/vi/Tf5rlIS6tkg/0.jpg)](https://www.youtube.com/watch?v=Tf5rlIS6tkg?t=2434)
