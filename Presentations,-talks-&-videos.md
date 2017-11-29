@@ -6,7 +6,6 @@ Want to know more about Fn Project from the people who created it?  Here's a lis
 
 - Java One keynote, Oct 2017 [![JavaOne Keynote](https://img.youtube.com/vi/Tf5rlIS6tkg/0.jpg)](https://www.youtube.com/watch?v=Tf5rlIS6tkg?t=2434)
 
-
 ## Upcoming presentations
 
 - 12/12/2017 Chad Arimura will be presenting at the Microservices Meetup Santa Clara: https://www.meetup.com/microservices/events/245392148/
