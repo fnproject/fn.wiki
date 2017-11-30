@@ -1,5 +1,12 @@
 Want to know more about Fn Project from the people who created it?  Here's a list of all the presentations which have been recorded, and upcoming talks
 
+## Upcoming presentations
+
+- 12th Dec 2017 Chad Arimura will be presenting at the Microservices Meetup Santa Clara: https://www.meetup.com/microservices/events/245392148/
+- Feb 2018 Derek Schultz will be presenting at the Rocky Mountain Oracle User Group: http://www.rmoug.org/
+- Feb 2018 Matthew Gilliard will be presenting at DevNexus, Atlanta GA: https://devnexus.com/
+- Apr 2018 Shaun Smith will be presenting at JAX: https://jax.de
+
 ## Recorded presentations
 
 You can find most/all recorded presentations about Fn at our [YouTube page](https://www.youtube.com/c/fnproj). Here are a few selected ones:
@@ -8,9 +15,3 @@ You can find most/all recorded presentations about Fn at our [YouTube page](http
 
 - Java One keynote, Oct 2017 [![JavaOne Keynote](https://img.youtube.com/vi/Tf5rlIS6tkg/0.jpg)](https://www.youtube.com/watch?v=Tf5rlIS6tkg?t=2434)
 
-## Upcoming presentations
-
-- 12th Dec 2017 Chad Arimura will be presenting at the Microservices Meetup Santa Clara: https://www.meetup.com/microservices/events/245392148/
-- Feb 2018 Derek Schultz will be presenting at the Rocky Mountain Oracle User Group: http://www.rmoug.org/
-- Feb 2018 Matthew Gilliard will be presenting at DevNexus, Atlanta GA: https://devnexus.com/
-- Apr 2018 Shaun Smith will be presenting at JAX: https://jax.de
